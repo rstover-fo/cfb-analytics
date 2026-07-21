@@ -1,3 +1,23 @@
+# ⚠️ Superseded by cfb-app
+
+> **This project is no longer under active development.** It has been superseded by
+> [**cfb-app** (CFB Team 360)](https://github.com/rstover-fo/cfb-app), the full-FBS
+> analytics dashboard backed by the
+> [cfb-database](https://github.com/rstover-fo/cfb-database) Supabase warehouse.
+> Live at https://v0-production-data-application.vercel.app — Sooners fans, start at
+> [`/ou`](https://v0-production-data-application.vercel.app/ou) for Sooner Mode.
+>
+> **Assets ported to cfb-app (July 2026):** the rivals/head-to-head page, the standalone
+> team-compare page, CSV export, the accessibility patterns (route error boundaries,
+> empty states, chart aria labels, table semantics), and the query-layer test discipline
+> (mocked-client fixtures/snapshots). The OU identity lives on as cfb-app's opt-in
+> Sooner Mode theme.
+>
+> This repo's DuckDB ingestion stack duplicated the cfb-database warehouse and could not
+> deploy serverless; it is kept for reference only.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
